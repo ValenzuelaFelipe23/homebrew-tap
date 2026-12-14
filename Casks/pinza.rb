@@ -1,8 +1,8 @@
 # Receta de Homebrew para Pinza. La completa y publica el workflow
 # .github/workflows/pinza-release.yml en el repo valenzuelafelipe23/homebrew-tap.
 cask "pinza" do
-  version "0.1.1"
-  sha256 "917d05fc0825370c466e6ccfcb2bc87dd6c46894691f2b88d4c33be6d3af1e12"
+  version "0.1.2"
+  sha256 "cae55890532c2f597289aafa1f6d8ef7534c6a22196570db433ec7de33cb4fae"
 
   url "https://github.com/valenzuelafelipe23/homebrew-tap/releases/download/pinza-v#{version}/Pinza.zip"
   name "Pinza"
