@@ -1,0 +1,2 @@
+# Las recetas de Homebrew son Ruby, pero no representan el lenguaje de las apps.
+Casks/*.rb linguist-detectable=false
