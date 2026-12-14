@@ -11,8 +11,8 @@
 <h3 align="center">Tu portapapeles y tus capturas, en el notch del Mac.</h3>
 
 <p align="center">
-  Sacas una captura y aparece al tiro en una isla negra que sale del notch, como el Dynamic Island del iPhone.<br>
-  La arrastras a donde la necesites, y todo lo que copias queda a un gesto de distancia.
+  Cada captura de pantalla aparece de inmediato junto al notch, en una vista inspirada en el Dynamic Island del iPhone.<br>
+  Arrástrala a cualquier app y accede a todo lo que has copiado sin salir de lo que estás haciendo.
 </p>
 
 <p align="center"><a href="../README.md">← Todas las apps</a></p>
