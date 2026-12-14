@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ValenzuelaFelipe23/homebrew-tap/releases"><img src="https://img.shields.io/github/v/release/ValenzuelaFelipe23/homebrew-tap?filter=pinza-v*&display_name=release&label=versi%C3%B3n&color=7c5cf0" alt="Versión"></a>
+  <a href="https://github.com/ValenzuelaFelipe23/homebrew-tap/releases"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FValenzuelaFelipe23%2Fhomebrew-tap%2Fmain%2Fversions%2Fpinza.json&query=%24.version&label=versi%C3%B3n&color=7c5cf0" alt="Versión"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-black?logo=apple" alt="macOS 14 o superior">
   <img src="https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-3b82f6" alt="Universal">
 </p>
